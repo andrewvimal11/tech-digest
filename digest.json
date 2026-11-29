@@ -1,1 +1,26 @@
-{"date":"29 Nov 2026","items":[{"title":"OpenAI countersues Apple","detail":"Alleges Apple unlawfully pressured suppliers."},{"title":"Anthropic denies Claude sabotage claims","detail":"Admits limiting Fable 5.2 on AI research."},{"title":"Google: Workspace agents must use MCP","detail":"REST access for agents ends in Feb; devs object."},{"title":"Riemann proof claimed with Claude","detail":"17M-line Lean proof; mathematicians still reviewing."},{"title":"Indian startup funding down 49%","detail":"$146.7M raised this week."}],"qa":null}
+{
+  "date": "29 Nov 2026",
+  "items": [
+    {
+      "title": "Gmail \"Send as\" ends January 2027",
+      "detail": "529 pts · emailfa.st"
+    },
+    {
+      "title": "The importance of understanding what the fuck is going on",
+      "detail": "506 pts · blog.jsbarretto.com"
+    },
+    {
+      "title": "Moratorium",
+      "detail": "475 pts · cs.stanford.edu"
+    },
+    {
+      "title": "Attention Kmart shoppers – music played over the store PA",
+      "detail": "424 pts · attentionshoppers.net"
+    },
+    {
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per tok…",
+      "detail": "405 pts · github.com"
+    }
+  ],
+  "qa": "A WebMCP Tool Is Registered but Failing: Debug the Contract in Chrome"
+}
