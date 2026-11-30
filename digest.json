@@ -1,26 +1,26 @@
 {
-  "date": "29 Nov 2026",
+  "date": "30 Nov 2026",
   "items": [
     {
-      "title": "Gmail \"Send as\" ends January 2027",
-      "detail": "529 pts · emailfa.st"
-    },
-    {
-      "title": "The importance of understanding what the fuck is going on",
-      "detail": "506 pts · blog.jsbarretto.com"
-    },
-    {
-      "title": "Moratorium",
-      "detail": "475 pts · cs.stanford.edu"
-    },
-    {
-      "title": "Attention Kmart shoppers – music played over the store PA",
-      "detail": "424 pts · attentionshoppers.net"
+      "title": "Why I can't sell you a €1 email inbox",
+      "detail": "737 pts · jannis.io"
     },
     {
       "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per tok…",
-      "detail": "405 pts · github.com"
+      "detail": "622 pts · github.com"
+    },
+    {
+      "title": "Google account banned due to Gemini usage?",
+      "detail": "568 pts · twitter.com"
+    },
+    {
+      "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine pape…",
+      "detail": "443 pts · science.org"
+    },
+    {
+      "title": "Banned from Google?",
+      "detail": "417 pts · bannedfromgoogle.com"
     }
   ],
-  "qa": "A WebMCP Tool Is Registered but Failing: Debug the Contract in Chrome"
+  "qa": "Your Agent Said “Done.” The Contract Wasn’t Searchable Yet."
 }
