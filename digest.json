@@ -1,26 +1,26 @@
 {
-  "date": "30 Nov 2026",
+  "date": "1 Dec 2026",
   "items": [
     {
-      "title": "Why I can't sell you a €1 email inbox",
-      "detail": "841 pts · jannis.io"
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "detail": "768 pts · cirg.org"
     },
     {
-      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per tok…",
-      "detail": "633 pts · github.com"
+      "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
+      "detail": "622 pts · mediaplaynews.com"
     },
     {
-      "title": "Google account banned due to Gemini usage?",
-      "detail": "579 pts · twitter.com"
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "detail": "568 pts · crowdgpt.net"
     },
     {
-      "title": "Banned from Google?",
-      "detail": "570 pts · bannedfromgoogle.com"
+      "title": "Philip Emanuel Weidmann has died",
+      "detail": "562 pts · reddit.com"
     },
     {
-      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-      "detail": "442 pts · twitter.com"
+      "title": "Advent of Code 2026",
+      "detail": "537 pts · adventofcode.com"
     }
   ],
-  "qa": "Your Agent Said “Done.” The Contract Wasn’t Searchable Yet."
+  "qa": "What Does the MCP Apps 2.1 WebMCP Bridge Actually Expose?"
 }
