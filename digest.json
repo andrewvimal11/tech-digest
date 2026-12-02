@@ -1,26 +1,26 @@
 {
-  "date": "1 Dec 2026",
+  "date": "3 Dec 2026",
   "items": [
     {
-      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-      "detail": "768 pts · cirg.org"
+      "title": "Warren Buffett has died",
+      "detail": "2065 pts · cnbc.com"
     },
     {
-      "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
-      "detail": "622 pts · mediaplaynews.com"
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "detail": "1403 pts · nsa.gov"
     },
     {
-      "title": "CrowdGPT – A Collaboratively Trained AI",
-      "detail": "568 pts · crowdgpt.net"
+      "title": "Don't Trust People Who Talk Like This",
+      "detail": "860 pts · honest-broker.com"
     },
     {
-      "title": "Philip Emanuel Weidmann has died",
-      "detail": "562 pts · reddit.com"
+      "title": "CellGemma – Model built to help accelerate discovery of new cancer th…",
+      "detail": "558 pts · deepmind.google"
     },
     {
-      "title": "Advent of Code 2026",
-      "detail": "537 pts · adventofcode.com"
+      "title": "Objections to \"AI\"",
+      "detail": "459 pts · eugenrochko.com"
     }
   ],
-  "qa": "What Does the MCP Apps 2.1 WebMCP Bridge Actually Expose?"
+  "qa": "Does FastAPI's own code still pass the type checker it adopted?"
 }
