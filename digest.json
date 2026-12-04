@@ -1,26 +1,26 @@
 {
-  "date": "3 Dec 2026",
+  "date": "4 Dec 2026",
   "items": [
     {
-      "title": "Warren Buffett has died",
-      "detail": "2065 pts · cnbc.com"
+      "title": "I wish we’d stop talking about how we’re going to cure cancer",
+      "detail": "1244 pts · science.org"
     },
     {
-      "title": "NSA advises immediate transition to post-quantum cryptography",
-      "detail": "1403 pts · nsa.gov"
+      "title": "Prelude 9B open European model",
+      "detail": "815 pts · openeurollm.eu"
     },
     {
-      "title": "Don't Trust People Who Talk Like This",
-      "detail": "860 pts · honest-broker.com"
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "detail": "762 pts · blog.cloudflare.com"
     },
     {
-      "title": "CellGemma – Model built to help accelerate discovery of new cancer th…",
-      "detail": "558 pts · deepmind.google"
+      "title": "Rex is now available to everyone",
+      "detail": "650 pts · superlogical.com"
     },
     {
-      "title": "Objections to \"AI\"",
-      "detail": "459 pts · eugenrochko.com"
+      "title": "A fictional, and simplified, account of an AI-enabled attack",
+      "detail": "533 pts · ai-killchain.airwars.org"
     }
   ],
-  "qa": "Does FastAPI's own code still pass the type checker it adopted?"
+  "qa": "I measured 11 ways to give an AI agent a browser. The token bill ranged from 30…"
 }
