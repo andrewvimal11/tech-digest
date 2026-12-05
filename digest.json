@@ -1,26 +1,26 @@
 {
-  "date": "4 Dec 2026",
+  "date": "5 Dec 2026",
   "items": [
     {
-      "title": "I wish we’d stop talking about how we’re going to cure cancer",
-      "detail": "1244 pts · science.org"
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "detail": "881 pts · an.dywa.ng"
     },
     {
-      "title": "Prelude 9B open European model",
-      "detail": "815 pts · openeurollm.eu"
+      "title": "Forms at U.S. banks sending hashed data, including SSNs, to X or Redd…",
+      "detail": "684 pts · melurna.com"
     },
     {
-      "title": "Cloudflare will be fully post-quantum in 2027",
-      "detail": "762 pts · blog.cloudflare.com"
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late (…",
+      "detail": "597 pts · reddit.com"
     },
     {
-      "title": "Rex is now available to everyone",
-      "detail": "650 pts · superlogical.com"
+      "title": "Richest 0.01% of Americans now hold more than in 1929",
+      "detail": "568 pts · bsky.app"
     },
     {
-      "title": "A fictional, and simplified, account of an AI-enabled attack",
-      "detail": "533 pts · ai-killchain.airwars.org"
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "detail": "554 pts · echo.ls"
     }
   ],
-  "qa": "I measured 11 ways to give an AI agent a browser. The token bill ranged from 30…"
+  "qa": "The Café Replaced Its Espresso Machine. Then Nobody Could Find Their Coffee"
 }
