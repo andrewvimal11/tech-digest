@@ -1,26 +1,26 @@
 {
-  "date": "7 Dec 2026",
+  "date": "8 Dec 2026",
   "items": [
     {
-      "title": "LLM UI smells and how to avoid them",
-      "detail": "954 pts · gist.github.com"
+      "title": "Thank You HN: Six Years of Mathematics",
+      "detail": "1093 pts · news.ycombinator.com"
     },
     {
-      "title": "Making open-source models reliable research assistants for mathematic…",
-      "detail": "910 pts · hy.tencent.ai"
+      "title": "Materia-UI: A Final Fantasy VII UI component library",
+      "detail": "748 pts · materia-ui.com"
     },
     {
-      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-      "detail": "648 pts · newrepublic.com"
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "detail": "650 pts · openwall.com"
     },
     {
-      "title": "Local models are good enough now",
-      "detail": "589 pts · potluria.com"
+      "title": "They are vibecoding in the field",
+      "detail": "586 pts · fig.blue"
     },
     {
-      "title": "Cracking the cryptogram in a Zürich law firm's window",
-      "detail": "534 pts · dogatekin.com"
+      "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
+      "detail": "463 pts · int08h.com"
     }
   ],
-  "qa": "Testing Currency Display with Playwright: Locales, Intl Formatting and Mocked R…"
+  "qa": "Who Tests the Tests? Building an Open Source Test Quality Analyzer"
 }
