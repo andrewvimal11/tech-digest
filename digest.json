@@ -1,26 +1,26 @@
 {
-  "date": "8 Dec 2026",
+  "date": "9 Dec 2026",
   "items": [
     {
-      "title": "Thank You HN: Six Years of Mathematics",
-      "detail": "1093 pts · news.ycombinator.com"
+      "title": "Nano Banana 3",
+      "detail": "1134 pts · blog.google"
     },
     {
-      "title": "Materia-UI: A Final Fantasy VII UI component library",
-      "detail": "748 pts · materia-ui.com"
+      "title": "The EU is sneaking Chat Control through the backdoor",
+      "detail": "964 pts · thomasfazi.com"
     },
     {
-      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-      "detail": "650 pts · openwall.com"
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "detail": "925 pts · lesswrong.com"
     },
     {
-      "title": "They are vibecoding in the field",
-      "detail": "586 pts · fig.blue"
+      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Don…",
+      "detail": "570 pts · ibtimes.co.uk"
     },
     {
-      "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
-      "detail": "463 pts · int08h.com"
+      "title": "State of AI, 2026",
+      "detail": "507 pts · openrouter.ai"
     }
   ],
-  "qa": "Who Tests the Tests? Building an Open Source Test Quality Analyzer"
+  "qa": "Blocking images in Playwright cost us more proxy traffic, not less"
 }
