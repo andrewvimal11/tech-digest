@@ -1,26 +1,26 @@
 {
-  "date": "11 Dec 2026",
+  "date": "12 Dec 2026",
   "items": [
     {
-      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "detail": "1280 pts · impidev.substack.com"
+      "title": "GPT-6.3 Astra",
+      "detail": "1598 pts · openai.com"
     },
     {
-      "title": "Evangelion UI",
-      "detail": "961 pts · ff.bio"
+      "title": "Stop the STOP CSAM Act",
+      "detail": "787 pts · blog.cryptographyengineering.com"
     },
     {
-      "title": "Is your son an open source AI hacker?",
-      "detail": "866 pts · trustmebrocertificateauthority.com"
+      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedl…",
+      "detail": "607 pts · blog.projectnightcrawler.dev"
     },
     {
-      "title": "US govt and frontier AI labs plotting to kill off open-weight AI mode…",
-      "detail": "865 pts · twitter.com"
+      "title": "Portable Markdown – A PDF Alternative",
+      "detail": "502 pts · portablemarkdown.com"
     },
     {
-      "title": "Attention really is all you need",
-      "detail": "739 pts · nickalexander.org"
+      "title": "Claude suspected I was removing DRM from Kindle books I own and shut…",
+      "detail": "478 pts · twitter.com"
     }
   ],
-  "qa": "More Tests, Less Confidence: Unit Testing in the AI Age"
+  "qa": "100% Green Tests, 0% Ready for Real Code"
 }
