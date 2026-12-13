@@ -1,26 +1,26 @@
 {
-  "date": "12 Dec 2026",
+  "date": "13 Dec 2026",
   "items": [
     {
-      "title": "GPT-6.3 Astra",
-      "detail": "1598 pts · openai.com"
+      "title": "I found re-used images in Alzheimer's papers",
+      "detail": "598 pts · science.caseyhandmer.com"
     },
     {
-      "title": "Stop the STOP CSAM Act",
-      "detail": "787 pts · blog.cryptographyengineering.com"
+      "title": "The abc conjecture [pdf]",
+      "detail": "582 pts · github.com"
     },
     {
-      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedl…",
-      "detail": "607 pts · blog.projectnightcrawler.dev"
+      "title": "The extended Riemann hypothesis",
+      "detail": "415 pts · math.mit.edu"
     },
     {
-      "title": "Portable Markdown – A PDF Alternative",
-      "detail": "502 pts · portablemarkdown.com"
+      "title": "Cat Petting Simulator",
+      "detail": "373 pts · pet-the-cat.pages.dev"
     },
     {
-      "title": "Claude suspected I was removing DRM from Kindle books I own and shut…",
-      "detail": "478 pts · twitter.com"
+      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth…",
+      "detail": "369 pts · openwall.com"
     }
   ],
-  "qa": "100% Green Tests, 0% Ready for Real Code"
+  "qa": "The Café's Happy Hour Happened Twice. Then It Didn't Happen at All"
 }
