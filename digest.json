@@ -3,24 +3,24 @@
   "items": [
     {
       "title": "Researcher releases iOS zero-day after no response from Apple",
-      "detail": "1185 pts · github.com"
+      "detail": "2281 pts · github.com"
     },
     {
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "detail": "882 pts · simonwillison.net"
+      "title": "OpenPilot 1.0",
+      "detail": "934 pts · blog.comma.ai"
     },
     {
-      "title": "Principles of Loop Engineering",
-      "detail": "456 pts · jonathannen.com"
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "detail": "888 pts · openintelligence.foundation"
     },
     {
-      "title": "MacBooks can feel what you type: read keystrokes from the built-in mo…",
-      "detail": "448 pts · github.com"
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat dur…",
+      "detail": "768 pts · youtube.com"
     },
     {
-      "title": "Unauthorized access to the information system of France's Ministry of…",
-      "detail": "302 pts · presse.economie.gouv.fr"
+      "title": "Gemini Decision 2",
+      "detail": "461 pts · blog.google"
     }
   ],
-  "qa": "I Just Wanted a Browser Translator That Felt Right ☕"
+  "qa": "\"Page 3 of 12\" on a Chromium PDF: footerTemplate traps, @page margin boxes, and…"
 }
