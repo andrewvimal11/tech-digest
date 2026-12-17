@@ -1,26 +1,26 @@
 {
-  "date": "16 Dec 2026",
+  "date": "17 Dec 2026",
   "items": [
     {
-      "title": "Researcher releases iOS zero-day after no response from Apple",
-      "detail": "2281 pts · github.com"
+      "title": "The end of Anna's Archive",
+      "detail": "2885 pts · annas-archive.gl"
     },
     {
-      "title": "OpenPilot 1.0",
-      "detail": "934 pts · blog.comma.ai"
+      "title": "I don't want your goddamn Claude output",
+      "detail": "1440 pts · news.ycombinator.com"
     },
     {
-      "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "detail": "888 pts · openintelligence.foundation"
+      "title": "Own Your Phone",
+      "detail": "1028 pts · ownyourphone.org"
     },
     {
-      "title": "Rtings discovers TV firmware mentioning their name, used to cheat dur…",
-      "detail": "768 pts · youtube.com"
+      "title": "Gemini Titanium",
+      "detail": "686 pts · blog.google"
     },
     {
-      "title": "Gemini Decision 2",
-      "detail": "461 pts · blog.google"
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "detail": "589 pts · reuters.com"
     }
   ],
-  "qa": "\"Page 3 of 12\" on a Chromium PDF: footerTemplate traps, @page margin boxes, and…"
+  "qa": "No Flights Found, or Did One Search Source Never Answer?"
 }
