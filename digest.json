@@ -1,25 +1,25 @@
 {
-  "date": "17 Dec 2026",
+  "date": "18 Dec 2026",
   "items": [
     {
-      "title": "The end of Anna's Archive",
-      "detail": "2885 pts · annas-archive.gl"
+      "title": "Bill C-22's passage is a generational mistake",
+      "detail": "1424 pts · openmedia.org"
     },
     {
-      "title": "I don't want your goddamn Claude output",
-      "detail": "1440 pts · news.ycombinator.com"
+      "title": "Mistral 5 Nano and Flash",
+      "detail": "1205 pts · mistral.ai"
     },
     {
-      "title": "Own Your Phone",
-      "detail": "1028 pts · ownyourphone.org"
+      "title": "Goodbye Electron: Native desktop and web on Rune",
+      "detail": "893 pts · opencode.ai"
     },
     {
-      "title": "Gemini Titanium",
-      "detail": "686 pts · blog.google"
+      "title": "Claude Conjectures",
+      "detail": "560 pts · anthropic.com"
     },
     {
-      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-      "detail": "589 pts · reuters.com"
+      "title": "Google suspended our whole GCP project on a suspected Gemini terms vi…",
+      "detail": "427 pts · canarics.com"
     }
   ],
   "qa": "No Flights Found, or Did One Search Source Never Answer?"
