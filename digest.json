@@ -1,26 +1,26 @@
 {
-  "date": "20 Dec 2026",
+  "date": "21 Dec 2026",
   "items": [
     {
-      "title": "Anthropic is becoming one of the greatest threats to scientific freed…",
-      "detail": "2265 pts · twitter.com"
+      "title": "Block Anthropic traffic from your websites",
+      "detail": "1523 pts · github.com"
     },
     {
-      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "detail": "1812 pts · github.com"
+      "title": "Goodbye, Anthropic",
+      "detail": "1153 pts · verne.sh"
     },
     {
-      "title": "Wix refunded my com domain transfer, locked my account, and now claim…",
-      "detail": "1120 pts · news.ycombinator.com"
+      "title": "It's already too late",
+      "detail": "727 pts · geohot.github.io"
     },
     {
-      "title": "Don't pay Claude API rates",
-      "detail": "647 pts · lukasschwab.me"
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "detail": "721 pts · lemmy.ml"
     },
     {
-      "title": "The wastefulness of tech",
-      "detail": "426 pts · tadaima.bearblog.dev"
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "detail": "652 pts · paul.koeck.dev"
     }
   ],
-  "qa": "Why refreshing during a win animation erased a solved puzzle"
+  "qa": "Can Modern Web Guidance Improve a Booking Dialog?"
 }
