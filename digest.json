@@ -1,26 +1,26 @@
 {
-  "date": "21 Dec 2026",
+  "date": "22 Dec 2026",
   "items": [
     {
-      "title": "Block Anthropic traffic from your websites",
-      "detail": "1523 pts · github.com"
+      "title": "\"I can't give you that tokenizer\"",
+      "detail": "1758 pts · claude.ai"
     },
     {
-      "title": "Goodbye, Anthropic",
-      "detail": "1153 pts · verne.sh"
+      "title": "Not a great way for paying back what you learned from others",
+      "detail": "1335 pts · twitter.com"
     },
     {
-      "title": "It's already too late",
-      "detail": "727 pts · geohot.github.io"
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "detail": "1147 pts · anthropic.com"
     },
     {
-      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
-      "detail": "721 pts · lemmy.ml"
+      "title": "I hope Anthropic don’t bring an end to our luck",
+      "detail": "883 pts · simmsreeve.com"
     },
     {
-      "title": "I got a live feed of everyone's Gemini chat titles",
-      "detail": "652 pts · paul.koeck.dev"
+      "title": "Don't cancel your subscriptions, open-source your traces",
+      "detail": "791 pts · jonat.li"
     }
   ],
-  "qa": "Can Modern Web Guidance Improve a Booking Dialog?"
+  "qa": "Playwright MCP in Practice: 150 Agent Runs, Zero False Successes"
 }
