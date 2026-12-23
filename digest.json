@@ -1,26 +1,26 @@
 {
-  "date": "22 Dec 2026",
+  "date": "23 Dec 2026",
   "items": [
     {
-      "title": "\"I can't give you that tokenizer\"",
-      "detail": "1758 pts · claude.ai"
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "detail": "1452 pts · mistral.ai"
     },
     {
-      "title": "Not a great way for paying back what you learned from others",
-      "detail": "1335 pts · twitter.com"
+      "title": "Starship Caught",
+      "detail": "1376 pts · space.com"
     },
     {
-      "title": "Opus 5.6 and Sonnet 5.6",
-      "detail": "1147 pts · anthropic.com"
+      "title": "I'm canceling my Anthropic Max subscription",
+      "detail": "1270 pts · news.ycombinator.com"
     },
     {
-      "title": "I hope Anthropic don’t bring an end to our luck",
-      "detail": "883 pts · simmsreeve.com"
+      "title": "Linux on Apple Silicon M1-M6",
+      "detail": "821 pts · aurorasilicon.org"
     },
     {
-      "title": "Don't cancel your subscriptions, open-source your traces",
-      "detail": "791 pts · jonat.li"
+      "title": "Claude Opus 5.6 requires data retention by default",
+      "detail": "647 pts · claude.com"
     }
   ],
-  "qa": "Playwright MCP in Practice: 150 Agent Runs, Zero False Successes"
+  "qa": "How to Add a Background Worker to an Existing Go net/http API"
 }
