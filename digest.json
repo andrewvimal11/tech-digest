@@ -1,26 +1,26 @@
 {
-  "date": "23 Dec 2026",
+  "date": "24 Dec 2026",
   "items": [
     {
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "detail": "1452 pts · mistral.ai"
+      "title": "Shellvetica",
+      "detail": "1057 pts · eieio.games"
     },
     {
-      "title": "Starship Caught",
-      "detail": "1376 pts · space.com"
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "detail": "577 pts · notebookcheck.net"
     },
     {
-      "title": "I'm canceling my Anthropic Max subscription",
-      "detail": "1270 pts · news.ycombinator.com"
+      "title": "Undocumented Hacker News Features",
+      "detail": "561 pts · github.com"
     },
     {
-      "title": "Linux on Apple Silicon M1-M6",
-      "detail": "821 pts · aurorasilicon.org"
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "detail": "409 pts · micjm.com"
     },
     {
-      "title": "Claude Opus 5.6 requires data retention by default",
-      "detail": "647 pts · claude.com"
+      "title": "Beating optimized CUDA with ordinary Rust",
+      "detail": "343 pts · vectorware.com"
     }
   ],
-  "qa": "How to Add a Background Worker to an Existing Go net/http API"
+  "qa": "Can a Policy Rewrite Keep Every Number and Still Change Who May Book?"
 }
