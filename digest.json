@@ -1,26 +1,26 @@
 {
-  "date": "24 Dec 2026",
+  "date": "25 Dec 2026",
   "items": [
     {
-      "title": "Shellvetica",
-      "detail": "1057 pts · eieio.games"
+      "title": "Judge bans Meta glasses in the Netherlands",
+      "detail": "1203 pts · thefirewall.eu"
     },
     {
-      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-      "detail": "577 pts · notebookcheck.net"
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "detail": "1177 pts · vectorwire.ai"
     },
     {
-      "title": "Undocumented Hacker News Features",
-      "detail": "561 pts · github.com"
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherl…",
+      "detail": "787 pts · reuters.com"
     },
     {
-      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-      "detail": "409 pts · micjm.com"
+      "title": "Meta Glasses Banned in the Netherlands",
+      "detail": "578 pts · uitspraken.rechtspraak.nl"
     },
     {
-      "title": "Beating optimized CUDA with ordinary Rust",
-      "detail": "343 pts · vectorware.com"
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "detail": "492 pts · openwall.com"
     }
   ],
-  "qa": "Can a Policy Rewrite Keep Every Number and Still Change Who May Book?"
+  "qa": "The Model Worked. The Shell Pretending to Be a Human Didn't."
 }
