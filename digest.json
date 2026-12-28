@@ -1,25 +1,25 @@
 {
-  "date": "27 Dec 2026",
+  "date": "28 Dec 2026",
   "items": [
     {
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 mont…",
-      "detail": "961 pts · epoch.ai"
+      "title": "Pulling up the ladder, locking down the future",
+      "detail": "1396 pts · joshstrange.com"
     },
     {
-      "title": "If using Opus 5.6, check your projects and skills with a different pr…",
-      "detail": "574 pts · reddit.com"
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "detail": "1138 pts · twitter.com"
     },
     {
-      "title": "The bitter lesson of biology: Compute doesn’t always win",
-      "detail": "360 pts · aaronfeller.substack.com"
+      "title": "New Collision Attacks on SHA-512",
+      "detail": "600 pts · eprint.iacr.org"
     },
     {
-      "title": "Simpler, Faster, Alternative to Nix",
-      "detail": "348 pts · namios.dev"
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "detail": "554 pts · chunkofcoal.com"
     },
     {
-      "title": "Lost our home in Georgia to eminent domain for a data center",
-      "detail": "314 pts · twitter.com"
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job t…",
+      "detail": "548 pts · nippon.com"
     }
   ],
   "qa": "The end-to-end tests are still planned for the holidays"
