@@ -1,26 +1,26 @@
 {
-  "date": "28 Dec 2026",
+  "date": "29 Dec 2026",
   "items": [
     {
-      "title": "Pulling up the ladder, locking down the future",
-      "detail": "1396 pts · joshstrange.com"
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "detail": "1970 pts · twitter.com"
     },
     {
-      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "detail": "1138 pts · twitter.com"
+      "title": "Time to DeClaude",
+      "detail": "1638 pts · de-claude.net"
     },
     {
-      "title": "New Collision Attacks on SHA-512",
-      "detail": "600 pts · eprint.iacr.org"
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "detail": "923 pts · github.com"
     },
     {
-      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "detail": "554 pts · chunkofcoal.com"
+      "title": "U.S. has launched military strike on Cuba",
+      "detail": "894 pts · nytimes.com"
     },
     {
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job t…",
-      "detail": "548 pts · nippon.com"
+      "title": "Claymation with Three.js",
+      "detail": "803 pts · github.com"
     }
   ],
-  "qa": "The end-to-end tests are still planned for the holidays"
+  "qa": "The Third Cup: Uneventful Days"
 }
