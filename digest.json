@@ -1,25 +1,25 @@
 {
-  "date": "29 Dec 2026",
+  "date": "30 Dec 2026",
   "items": [
     {
-      "title": "Anthropic is stealing researchers' work and banning their accounts?",
-      "detail": "1970 pts · twitter.com"
+      "title": "Unauthorized exfiltration from a testing environment",
+      "detail": "1636 pts · blog.google"
     },
     {
-      "title": "Time to DeClaude",
-      "detail": "1638 pts · de-claude.net"
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "detail": "1055 pts · wakefield.co"
     },
     {
-      "title": "Check if Claude Desktop's hidden device check ran on your computer",
-      "detail": "923 pts · github.com"
+      "title": "I'm starting to feel like I need a lawyer present when talking to Cla…",
+      "detail": "940 pts · twitter.com"
     },
     {
-      "title": "U.S. has launched military strike on Cuba",
-      "detail": "894 pts · nytimes.com"
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt…",
+      "detail": "706 pts · notebookcheck.net"
     },
     {
-      "title": "Claymation with Three.js",
-      "detail": "803 pts · github.com"
+      "title": "Why Anthropic is a bad company",
+      "detail": "700 pts · osano.ai"
     }
   ],
   "qa": "The Third Cup: Uneventful Days"
